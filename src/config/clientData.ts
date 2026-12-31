@@ -1,238 +1,304 @@
 // ============================================================
-//  CENTRALIZED CLIENT CONFIGURATION
+//  CENTRALIZED CLIENT CONFIGURATION — DERMOAI DEMO
 //  ─────────────────────────────────────────────────────────
-//  This is THE single source of truth for every piece of
-//  text, color, contact detail, and feature flag shown on
-//  the website.
+//  This is the single source of truth for website content,
+//  contact details, SEO settings, theme, and feature flags.
 //
-//  To customise for a new client, ONLY edit this file.
-//  Every section is clearly labeled.
+//  IMPORTANT:
+//  - This file contains illustrative demo content.
+//  - Doctor identity, qualifications, clinic address, hours,
+//    contact details, fees, ratings, and testimonials must be
+//    verified/replaced before using this for a real clinic.
+//  - Keep `demo.isDemo: true` while showing this preview.
 // ============================================================
 
 export const clientData = {
-
   // ── 0. SEO & GOOGLE INTEGRATION ───────────────────────────
-  //  ⭐ MOST IMPORTANT for Google ranking.
-  //  Fill these in as soon as the client has a live domain.
   seo: {
-    // The live website URL — NO trailing slash.
-    // Change this when deploying to production.
-    siteUrl: "https://yourclinic.com",
-
-    // Shown in browser tab & Google results (max ~60 chars)
-    titleTemplate: "%s | Dermatologist & Skin Specialist",
-
-    // Shown under the title in Google results (max ~160 chars)
+    // Live domain for this DermoAI demo website.
+    siteUrl: "https://dermoai.in",
+    titleTemplate: "%s | DermoAI Skin & Hair Clinic",
     metaDescription:
-      "Expert dermatology clinic offering acne treatment, anti-aging, laser hair reduction, pigmentation treatment & more. Book an appointment today.",
-
-    // Keywords for Google — include city name when live
-    // Example: "dermatologist in Mumbai, skin clinic near me, acne treatment Mumbai"
+      "Preview the DermoAI skin and hair clinic website demo. Explore dermatology service sections, sample doctor information, and WhatsApp appointment enquiries.",
     keywords:
-      "dermatologist, skin specialist, acne treatment, pigmentation treatment, laser hair removal, anti-aging, hair fall treatment, skin clinic, dermatology clinic India",
-
-    // Open Graph share image (shown when link is shared on WhatsApp/Facebook)
-    // Create a 1200x630px image and place it in /public
+      "DermoAI, dermatology clinic website demo, skin clinic website, dermatologist website design, clinic appointment booking, skin and hair care website",
     ogImage: "/og-image.png",
 
-    // ── Google Search Console ──────────────────────────────
-    // Step 1: Go to https://search.google.com/search-console
-    // Step 2: Add property → enter your domain
-    // Step 3: Choose "HTML tag" verification
-    // Step 4: Copy ONLY the content value (the part after content=") and paste below
-    googleSiteVerification: "", // e.g. "abc123XYZ_your_token_here"
+    // Add the real Google Search Console verification token before launch.
+    googleSiteVerification: "",
 
-    // ── Google Analytics 4 ────────────────────────────────
-    // Go to https://analytics.google.com → Admin → Create property
-    // Get the Measurement ID (starts with G-)
-    googleAnalyticsId: "", // e.g. "G-XXXXXXXXXX"
+    // Add the real Google Analytics 4 Measurement ID before launch.
+    googleAnalyticsId: "",
 
-    // ── Locale & Region ───────────────────────────────────
-    locale: "en_IN",  // Language_Country for Open Graph
+    locale: "en_IN",
     region: "IN",
-
-    // Twitter/X handle (optional) — with @ sign
     twitterHandle: "",
   },
 
   // ── 1. DEMO / RESELLER FLAGS ──────────────────────────────
-  //  Set `isDemo` to true while presenting to a prospect.
-  //  A banner will appear at the top of the site.
-  //  Set to false when a real client goes live.
+  // Keep this true for previews. Set false only after replacing
+  // the sample content with verified clinic information.
   demo: {
     isDemo: true,
-    bannerText: "🚀 Demo Preview — This website is fully customisable for your clinic.",
-    bannerSubText: "Contact us to get your own branded version.",
+    bannerText:
+      "DEMO WEBSITE — Sample clinic details and content for preview only.",
+    bannerSubText:
+      "This design can be customised with your clinic name, verified doctor profile, services, contact details, and branding.",
   },
 
   // ── 2. BRAND ──────────────────────────────────────────────
   brand: {
-    name: "Dr. Dermoai",
-    tagline: "Reveal Your Best Skin",
-    logoText: "Dermoai",
+    name: "DermoAI Skin & Hair Clinic",
+    tagline: "Thoughtful Care for Healthy Skin",
+    logoText: "DermoAI",
     builtBy: "Sultandev",
   },
 
   // ── 3. DOCTOR PROFILE ─────────────────────────────────────
+  // Fictional placeholder profile. Do not present as a real doctor.
   aboutDoctor: {
     heading: "Meet Your Dermatologist",
-    name: "Dr. Dermoai",
-    role: "Founder & Lead Dermatologist",
-    credentials: "(MBBS, MD, Dermatology)",
+    name: "Dr. Aanya Mehta",
+    role: "Sample Dermatologist Profile",
+    credentials: "Demo profile — replace with verified qualifications",
     bioParagraphs: [
-      "An MCI-recognised dermatologist with advanced training from a leading medical institution. Specialising in evidence-based skincare, hair care, and aesthetic medicine.",
-      "With years of clinical experience, our doctor brings expertise across general dermatology, cosmetic procedures, anti-aging treatments, and non-surgical facial rejuvenation.",
-      "Every treatment plan is tailored to the individual — because your skin is unique."
+      "This is illustrative profile content for the DermoAI website preview. Replace it with the treating clinician's verified education, medical registration, and professional background.",
+      "A real clinic profile can describe its approach to general dermatology, skin health, hair and scalp concerns, and aesthetic services, using only services the clinic actually provides.",
+      "Every patient's needs are different. The clinic should provide an individual assessment and explain suitable options during a consultation.",
     ],
     highlights: [
-      { value: "12+", label: "Years of Practice" },
-      { value: "5000+", label: "Happy Patients" },
-      { value: "20+", label: "Treatments Offered" },
+      { value: "08+", label: "Sample Service Categories" },
+      { value: "01", label: "Demo Doctor Profile" },
+      { value: "100%", label: "Customisable Website Content" },
     ],
     ctaText: "Book a Consultation",
     imageUrl: "/doctor-portrait.png",
   },
 
   // ── 4. CONTACT & LOCATION ─────────────────────────────────
+  // The phone number is carried over from the supplied config.
+  // Confirm that it is the correct clinic/demo enquiry number.
+  // Create and test the email inbox before publishing it.
   contact: {
     phone: "+91 9111951752",
-    email: "appointments@yourclinic.com",
-    address: "Your Clinic Address, City, State – 000000",
-    workingHours: "Mon – Sat: 10:00 AM – 7:00 PM",
-    // WhatsApp number (digits only, with country code, no + sign, no spaces)
-    // Used for form submission →  data is sent as a pre-filled WhatsApp message
-    whatsappNumber: "9111951752",
+    email: "appointments@dermoai.in",
+    address: "Demo clinic address — replace with the verified address before launch",
+    workingHours: "Mon – Sat: 10:00 AM – 7:00 PM (sample hours)",
+    // Digits only: country code + number.
+    whatsappNumber: "919111951752",
   },
 
   // ── 5. SOCIAL LINKS ───────────────────────────────────────
-  //  Set to empty string "" to hide an icon.
+  // Empty values hide social icons until official profiles exist.
   social: {
-    instagram: "https://instagram.com",
-    facebook: "https://facebook.com",
+    instagram: "",
+    facebook: "",
     linkedin: "",
     whatsapp: "https://wa.me/919111951752",
   },
 
   // ── 6. APPOINTMENT FORM ───────────────────────────────────
-  //  Controls what the booking form collects and how it submits.
   appointment: {
     formTitle: "Request an Appointment",
-    formSubTitle: "We'll confirm your slot within 1 hour during working hours.",
+    formSubTitle:
+      "Share your details on WhatsApp. The clinic can review your request and confirm availability.",
     submitVia: "whatsapp" as "whatsapp" | "email" | "both",
-    // Fields that appear in the form — set `enabled: false` to hide a field
     fields: {
-      name: { label: "Full Name", placeholder: "Rahul Sharma", required: true, enabled: true },
-      phone: { label: "Phone Number", placeholder: "+91 98765 00000", required: true, enabled: true },
-      email: { label: "Email Address", placeholder: "rahul@example.com", required: false, enabled: true },
-      service: { label: "Concern / Service", placeholder: "e.g. Acne, Hair Fall, Pigmentation", required: false, enabled: true },
-      message: { label: "Additional Notes", placeholder: "Any other details you'd like to share…", required: false, enabled: true },
+      name: {
+        label: "Full Name",
+        placeholder: "Enter your full name",
+        required: true,
+        enabled: true,
+      },
+      phone: {
+        label: "Phone Number",
+        placeholder: "+91 98765 00000",
+        required: true,
+        enabled: true,
+      },
+      email: {
+        label: "Email Address",
+        placeholder: "you@example.com",
+        required: false,
+        enabled: true,
+      },
+      service: {
+        label: "Concern / Service",
+        placeholder: "Select a service or describe your concern",
+        required: false,
+        enabled: true,
+      },
+      message: {
+        label: "Additional Notes",
+        placeholder: "Add a preferred day or any details for the clinic…",
+        required: false,
+        enabled: true,
+      },
     },
-    successMessage: "Thank you! We'll confirm your appointment via WhatsApp shortly.",
+    successMessage:
+      "Your appointment request is ready. Send the pre-filled WhatsApp message so the clinic can review it.",
   },
 
   // ── 7. HERO SECTION ───────────────────────────────────────
   hero: {
-    headline: "Expert Skin Care for a Radiant You",
-    subheadline: "Board-certified dermatologists dedicated to medical and cosmetic excellence. Experience personalised treatments in a luxurious setting.",
+    headline: "Confident Skin Starts with Thoughtful Care",
+    subheadline:
+      "Explore a sample skin and hair clinic experience with clear service information and a simple appointment enquiry process.",
     ctaText: "Book Appointment",
-    imageUrl: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=2000&auto=format&fit=crop",
-    badge: "Now welcoming new patients",
-    rating: 4.9,
-    patientCount: "2,000+ happy patients",
+    imageUrl:
+      "https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=2000&auto=format&fit=crop",
+    badge: "DermoAI clinic website demo",
+    // Zero avoids displaying an invented clinic rating in the preview.
+    rating: 0,
+    patientCount: "Demo preview — no real patient count",
+    ratingDisclaimer: "No verified clinic rating is configured.",
     note: {
-      title: "You will be heard",
-      text: "Every visit starts with a real conversation.",
+      title: "Care begins with a conversation",
+      text: "Share your concern and the clinic can guide you on the next step.",
     },
   },
 
   // ── 8. SERVICES ───────────────────────────────────────────
   services: [
-    { id: "acne", title: "Acne Treatment", description: "Advanced solutions for clear, blemish-free skin.", icon: "Sparkles" },
-    { id: "pigmentation", title: "Pigmentation Treatment", description: "Even out your skin tone with targeted therapies.", icon: "Droplets" },
-    { id: "anti-age", title: "Anti-Ageing Services", description: "Restore youthful radiance with modern techniques.", icon: "Stethoscope" },
-    { id: "skin-booster", title: "Skin Boosters", description: "Deep hydration treatments for a luminous glow.", icon: "Zap" },
-    { id: "chemical-peels", title: "Chemical Peels", description: "Rejuvenate and refresh your complexion effectively.", icon: "Droplets" },
-    { id: "laser-hair", title: "Laser Hair Reduction", description: "Safe, long-lasting smooth skin solution.", icon: "Zap" },
+    {
+      id: "acne",
+      title: "Acne & Breakout Care",
+      description:
+        "Information and consultation options for common acne and breakout concerns.",
+      icon: "Sparkles",
+    },
+    {
+      id: "pigmentation",
+      title: "Pigmentation Care",
+      description:
+        "Consultation for uneven skin tone, dark spots, and pigmentation concerns.",
+      icon: "Droplets",
+    },
+    {
+      id: "hair-scalp",
+      title: "Hair & Scalp Care",
+      description:
+        "Assessment and guidance for common hair and scalp concerns.",
+      icon: "Stethoscope",
+    },
+    {
+      id: "eczema",
+      title: "Eczema & Dermatitis Consultation",
+      description:
+        "Support for discussing recurring irritation, dryness, and dermatitis concerns.",
+      icon: "Leaf",
+    },
+    {
+      id: "psoriasis",
+      title: "Psoriasis Consultation",
+      description:
+        "A consultation option for people seeking an assessment of psoriasis concerns.",
+      icon: "ShieldCheck",
+    },
+    {
+      id: "chemical-peels",
+      title: "Chemical Peel Consultation",
+      description:
+        "Discuss whether a professional skin-resurfacing treatment is appropriate.",
+      icon: "Droplets",
+    },
+    {
+      id: "laser-hair",
+      title: "Laser Hair Reduction",
+      description:
+        "Learn about the clinic's laser hair-reduction service and suitability assessment.",
+      icon: "Zap",
+    },
+    {
+      id: "general-consultation",
+      title: "General Skin Consultation",
+      description:
+        "A starting point for discussing skin concerns with a qualified clinician.",
+      icon: "Stethoscope",
+    },
   ],
 
   // ── 8B. TREATMENTS (FOR BOOKING FORM) ─────────────────────
-  //  List of treatments available for selection in the booking form
   treatments: [
-    { id: "acne", name: "Acne Treatment" },
-    { id: "pigmentation", name: "Pigmentation Treatment" },
-    { id: "anti-age", name: "Anti-Ageing Services" },
-    { id: "skin-booster", name: "Skin Boosters" },
-    { id: "chemical-peels", name: "Chemical Peels" },
+    { id: "acne", name: "Acne & Breakout Care" },
+    { id: "pigmentation", name: "Pigmentation Care" },
+    { id: "hair-scalp", name: "Hair & Scalp Care" },
+    { id: "eczema", name: "Eczema & Dermatitis Consultation" },
+    { id: "psoriasis", name: "Psoriasis Consultation" },
+    { id: "chemical-peels", name: "Chemical Peel Consultation" },
     { id: "laser-hair", name: "Laser Hair Reduction" },
-    { id: "hair-fall", name: "Hair Fall Treatment" },
-    { id: "consultation", name: "General Consultation" },
+    { id: "general-consultation", name: "General Skin Consultation" },
   ],
 
   // ── 8C. BOOKING FORM CONFIG ───────────────────────────────
-  //  Configuration for the appointment booking system
   booking: {
     enabled: true,
     formTitle: "Book Your Appointment",
-    formSubtitle: "We'll connect with you within 2 hours during working hours",
-    successMessage: "✅ Your booking has been submitted! You'll be redirected to WhatsApp now.",
-    // Set to false to disable sticky mobile CTA
+    formSubtitle:
+      "Send an enquiry with your preferred service and contact details.",
+    successMessage:
+      "Your request is ready to share on WhatsApp. The clinic should confirm the appointment separately.",
     stickyCtaEnabled: true,
   },
 
   // ── 9. TESTIMONIALS ───────────────────────────────────────
+  // These are clearly labelled sample quotes, not real patient reviews.
+  // Replace them only with genuine reviews used with permission.
   testimonials: [
     {
       id: 1,
-      name: "Diksha W.",
-      text: "The best ever doctor for skin and hair issues! Explains everything brilliantly. Highly recommended!",
+      name: "Sample Patient 01",
+      text: "The appointment process was clear and the information was easy to understand.",
       rating: 5,
-      source: "Google"
+      source: "Demo sample — not a real review",
     },
     {
       id: 2,
-      name: "Abhinav Y.",
-      text: "Doctor addresses skin issues very accurately and gives enough time to understand the causes. One of the best!",
+      name: "Sample Patient 02",
+      text: "The website made it simple to find the service information and send an enquiry.",
       rating: 5,
-      source: "Google"
+      source: "Demo sample — not a real review",
     },
     {
       id: 3,
-      name: "Muskan S.",
-      text: "Excellent experience. Calm, knowledgeable, and explains everything clearly. Treatment was effective and well-planned.",
+      name: "Sample Patient 03",
+      text: "A clean and straightforward clinic website experience.",
       rating: 5,
-      source: "Google"
-    }
+      source: "Demo sample — not a real review",
+    },
   ],
 
   // ── 10. FAQs ──────────────────────────────────────────────
   faqs: [
     {
       question: "Do I need to book an appointment in advance?",
-      answer: "Walk-ins are welcome, but we recommend booking in advance for a personalised experience with minimal wait time."
+      answer:
+        "For this demo, use the appointment form to send an enquiry on WhatsApp. The clinic should confirm availability directly.",
     },
     {
       question: "What are the consultation charges?",
-      answer: "Initial consultation is ₹500, valid for 7 days. Follow-up after 7 days is ₹350."
+      answer:
+        "Consultation fees are not configured in this demo. Contact the clinic for its current fees, or add verified pricing before launch.",
     },
     {
-      question: "What treatments do you offer?",
-      answer: "Acne, pigmentation, tanning, vitiligo, psoriasis, hair fall, and advanced anti-aging cosmetic treatments."
+      question: "What services are listed on this website?",
+      answer:
+        "This sample website includes acne and breakout care, pigmentation care, hair and scalp care, eczema and dermatitis consultation, psoriasis consultation, chemical peel consultation, laser hair reduction, and general skin consultation. Confirm the actual services with the clinic before publishing.",
     },
     {
-      question: "Is the clinic unisex?",
-      answer: "Yes, our clinic warmly welcomes clients of all genders."
+      question: "Who can enquire with the clinic?",
+      answer:
+        "The sample appointment form is designed for general enquiries. The clinic should confirm its patient eligibility and appointment policies.",
     },
     {
-      question: "Do you offer pre-wedding skin treatments?",
-      answer: "Yes! Customised bridal and pre-wedding skin packages are available. Contact us for details."
-    }
+      question: "Are the doctor profile and patient reviews real?",
+      answer:
+        "No. This is a website demo. The doctor profile, testimonials, and other sample details must be replaced with verified clinic information before the website goes live.",
+    },
   ],
 
   // ── 11. THEME / COLORS ────────────────────────────────────
-  //  Brand palette:
-  //  Primary (Forest Green): #4B624A
-  //  Background (Warm White): #F5F6F0
-  //  Accent (Coral Red): #E64435
+  // Deep indigo, muted green, and warm neutral palette.
   colors: {
     primary: "#282B4A",
     primaryHover: "#3A4E39",
@@ -243,7 +309,6 @@ export const clientData = {
   },
 
   // ── 12. TYPOGRAPHY ─────────────────────────────────────────
-  //  Site-wide font configuration
   typography: {
     fontName: "Geist Mono",
     fontFamily: "var(--font-mono), 'Geist Mono', monospace",
